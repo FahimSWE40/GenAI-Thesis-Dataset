@@ -5,9 +5,10 @@ Version 1.0 · December 2026
 ## Summary
 Item-level survey answers from 326 undergraduate students in Bangladesh who use generative AI (GenAI) tools such as ChatGPT, Gemini and Copilot for their studies. The survey measured GenAI dependence, cognitive offloading, AI literacy, critical thinking disposition, preference for people over AI chatbots, human connectedness and self-efficacy with 35 five-point items. It also records background data, GenAI tools used, how often and for what, and two attention checks.
 
-These are the data analysed in the study "Effects of GenAI Dependence on Critical Thinking, Social Connectivity, and Self-Efficacy among Bangladeshi University Students" (manuscript submitted to BMC Psychology).
+These are the data analysed in the study "Effects of GenAI Dependence on Critical Thinking, Social Connectivity, and Self-Efficacy among Bangladeshi University Students" 
 
-Authors: Fahim Bin Forhad (corresponding), Md. Abdul Kader. Daffodil International University, Dhaka, Bangladesh.
+Author: Fahim Bin Forhad. Department of Software Engineering, Daffodil International University, Dhaka, Bangladesh. 
+Supervisor: DR. Md. Abdul Kader. Department of Software Engineering, Daffodil International University, Dhaka, Bangladesh.
 
 ## Files
 | File | What it holds |
