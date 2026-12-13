@@ -1,50 +1,67 @@
-# GenAI Dependence Thesis Dataset
+# GenAI Dependence and Student Outcomes: Survey Dataset from Bangladeshi Undergraduates
 
-The original survey dataset, de-identified respondent-level construct scores, and aggregate analysis tables for *Effects of GenAI Dependence on Critical Thinking, Social Connectivity, and Self-Efficacy among Bangladeshi University Students*, by Fahim Bin Forhad, Department of Software Engineering, Daffodil International University.
+Version 1.0 · December 2026
 
-## Study and sample
+## Summary
+Item-level survey answers from 326 undergraduate students in Bangladesh who use generative AI (GenAI) tools such as ChatGPT, Gemini and Copilot for their studies. The survey measured GenAI dependence, cognitive offloading, AI literacy, critical thinking disposition, preference for people over AI chatbots, human connectedness and self-efficacy with 35 five-point items. It also records background data, GenAI tools used, how often and for what, and two attention checks.
 
-This cross-sectional study surveyed undergraduate students in Bangladesh who were at least 18 and had used generative AI for study in the previous six months. Participants were recruited by convenience sampling and completed a bilingual English–Bangla questionnaire online or on paper. The questionnaire used five-point response scales for the measured constructs.
+These are the data analysed in the study "Effects of GenAI Dependence on Critical Thinking, Social Connectivity, and Self-Efficacy among Bangladeshi University Students" (manuscript submitted to BMC Psychology).
 
-[Open the online survey](https://gen-ai-survey.vercel.app/)
-
-Of 355 collected responses, 336 were marked valid. The primary analysis used 219 valid responses with complete data on all 30 model items and both attention checks passed. The robustness analysis used 327 valid responses with complete model data and retained respondents who failed an attention check. Both cohorts come from the same survey. The intermediate count of 226 in the sample-flow table represents the strict screening flag before the final complete-item requirement.
-
-| Code | Construct |
-|---|---|
-| GD | GenAI dependence |
-| CO | Cognitive offloading, or delegating thinking tasks to GenAI |
-| AL | AI literacy |
-| CT | Self-reported critical thinking |
-| SC | Preference for people over AI chatbots |
-| HC | Human connectedness |
-| ASE | Academic self-efficacy |
-
-## Analysis tools
-
-- **SPSS, Python, and R** supported screening and preliminary analyses, including descriptive statistics, Cronbach’s alpha, Pearson correlations, Welch tests with Holm adjustment for survey mode, and a principal-component screen for common method variance.
-- **R and SEMinR** estimated partial least squares structural equation models (PLS-SEM) with 5,000 bootstrap draws. The models assessed reliability and validity, direct and indirect associations, and whether AI literacy moderated the dependence–offloading association.
-- **Python, scikit-learn, and XGBoost** compared a mean-prediction baseline, elastic net, random forest, and XGBoost. Model selection used five-fold cross-validation on 175 training cases. Evaluation used 44 held-out cases and reported MAE, RMSE, and R². Paired bootstrap intervals quantified improvement over baseline. Permutation importance and SHAP were used to examine feature contributions.
+Authors: Fahim Bin Forhad (corresponding), Md. Abdul Kader. Daffodil International University, Dhaka, Bangladesh.
 
 ## Files
-
-| File | Contents |
+| File | What it holds |
 |---|---|
-| [Dataset.csv](Dataset.csv) | Original survey file with 355 response records and 94 columns, including screening flags, background and usage fields, item responses, and source construct means |
-| [data/Dataset.csv](data/Dataset.csv) | One row per respondent in the 327-person robustness cohort, with seven construct means and a primary-cohort indicator |
-| [data/sample-flow.csv](data/sample-flow.csv) | Counts at collection, validation and analysis screening stages |
-| [data/construct-descriptives.csv](data/construct-descriptives.csv) | Primary sample means, standard deviations and distribution statistics by construct |
-| [data/tools-and-purposes.csv](data/tools-and-purposes.csv) | Counts and percentages by tool and academic purpose, using 219 as the denominator |
-| [analysis/construct-correlations.csv](analysis/construct-correlations.csv) | Pairwise construct correlations |
-| [analysis/sem-measurement.csv](analysis/sem-measurement.csv) | Primary measurement model reliability and validity statistics |
-| [analysis/sem-paths-by-cohort.csv](analysis/sem-paths-by-cohort.csv) | Standardized path estimates and bootstrap intervals in both cohorts |
-| [analysis/sem-effects-primary.csv](analysis/sem-effects-primary.csv) | Primary direct, indirect and total estimates by outcome |
-| [analysis/sem-effects-robustness.csv](analysis/sem-effects-robustness.csv) | Robustness direct, indirect and total estimates by outcome |
-| [analysis/ml-heldout-metrics.csv](analysis/ml-heldout-metrics.csv) | Selected models, feature sets and test performance by outcome |
-| [analysis/ml-baseline-gain-ci.csv](analysis/ml-baseline-gain-ci.csv) | Bootstrap intervals for baseline MAE minus model MAE. Positive values favor the model. |
+| GenAI_Dependence_Survey_Data.csv | The dataset: 326 rows (one per student) x 81 columns, coded answers |
+| GenAI_Dependence_Survey_Data.xlsx | The same data (sheet "Data") and the data dictionary (sheet "Data_Dictionary") |
+| Data_Dictionary.csv | Every column: item code, exact question wording, answer codes, missing-value rule |
 
-The root `Dataset.csv` preserves the original file byte for byte. It includes records that did not qualify for analysis. The source score columns are preserved as supplied.
+## Data collection
+- Cross-sectional survey, convenience sample, October-November 2026.
+- Online form (12 October to 9 November 2026) and printed paper forms. Paper forms were typed into a structured entry workbook, and both sources use one coding scheme.
+- Bilingual questionnaire (English and Bangla), version 2.9. The exact wording of every item is in the data dictionary.
+- Participants: students aged 18 or over, studying for a bachelor's (honours) degree in Bangladesh, who had used a GenAI tool for their studies in the last 6 months. All gave informed consent before answering.
 
-In the de-identified `data/Dataset.csv`, use all 327 rows for the robustness cohort or filter `in_primary_sample` to `1` for the 219-person primary cohort. The `_mean` columns average the finalized model items for each construct on a 1–5 scale. The rows are shuffled. This file supports score-level analyses using the same cohort sizes as the thesis.
+## Samples
+| Step | n |
+|---|---|
+| Responses received (122 online + 233 paper) | 355 |
+| Not valid (online test, withdrawn, too-fast or repeat-device submissions) | 19 removed |
+| Missing answers on any of the 35 items (complete-case rule) | 10 removed |
+| **Robustness sample: all rows of this file** | **326** |
+| Failed at least one attention check (attention_pass = 0) | 108 |
+| **Primary sample: primary_sample = 1** | **218** |
 
-The other CSVs come from the thesis draft v3 results and analysis tables. Cite the thesis author and title when referencing the study, and identify the relevant repository table and commit when using these data.
+resp_id keeps the row number of the merged 355-row file, so its gaps are the 29 removed responses.
+
+## Coding
+- All 35 items use a 1-5 scale. SC items: 1 = Always an AI chatbot to 5 = Always a person. All other items: 1 = Strongly disagree to 5 = Strongly agree.
+- Constructs and items: GD = GD1, GD2, GD4, GD5, GD8; CO = CO2, CO3, CO5, CO6; AL = AL4-AL8; CT = CT2, CT3, CT4, CT8, CT9; SC = SC1, SC2, SC4, SC6, SC7, SC9; HC = HC1, HC3, HC4, HC5, HC6; SE = ASE1-ASE4, GSE1.
+- HC6 ("I often feel lonely") is stored as answered. Reverse it (6 - HC6) before scoring HC.
+- Construct scores are the mean of their items.
+- ATT (correct = 4) and ATT2 (correct = 2) are attention checks, not part of any score.
+- Tick-box questions (USE1, USE5, USE10) have one 0/1 column per option.
+- Blank = not answered. The only blanks are in cgpa_grp (51 students; optional).
+
+## Privacy
+No names, student IDs, email addresses or contact details were collected. Institution names, all free-text answers and online administrative fields (submission codes, timestamps, device data) were removed. Background data are broad categories only.
+
+## Ethics
+The study received ethics approval at Daffodil International University. Participation was voluntary and anonymous.
+
+## Licence
+CC BY 4.0. Please cite this dataset and the related article when you use it.
+
+## Repository files
+
+[Dataset.csv](Dataset.csv) is an identical copy of the release CSV for existing links. The original raw survey is excluded from this release.
+
+- [Construct scores](data/Dataset.csv) includes resp_id, primary_sample and seven means for all 326 students. Join by resp_id. The self-efficacy score is named SE_mean.
+- [Sample flow](data/sample-flow.csv) shows the number remaining after each screening step.
+- [Descriptive statistics](data/construct-descriptives.csv), [Pearson correlations](analysis/construct-correlations.csv) and [tools and purposes](data/tools-and-purposes.csv) use the 218 primary participants. Multiple selections were allowed, so percentages can sum to more than 100%.
+
+Run `python rebuild.py` with pandas and SciPy installed to regenerate the five derived tables from the named release CSV and dictionary. The script checks the cohort sizes and attention flags. Counts before complete-case screening come from the sample description above.
+
+### Previous model results
+
+The [archived SEM and machine learning tables](archive/previous-models/) used the previous cohorts (219 primary and 327 robustness). They do not describe this release. The final dataset package did not include the original modelling scripts or updated estimates.

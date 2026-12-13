@@ -1,22 +1,22 @@
-question,option,n_selected,pct_of_219
-Tool (USE1),ChatGPT,205,93.6
-Tool (USE1),Google Gemini,169,77.2
-Tool (USE1),Claude,121,55.3
-Tool (USE1),DeepSeek,48,21.9
-Tool (USE1),Meta AI,36,16.4
-Tool (USE1),Grammarly AI / QuillBot,30,13.7
-Tool (USE1),Perplexity,24,11.0
+question,option,n_selected,pct_of_218
+Tool (USE1),ChatGPT,204,93.6
+Tool (USE1),Google Gemini,168,77.1
+Tool (USE1),Claude,120,55.0
+Tool (USE1),DeepSeek,47,21.6
+Tool (USE1),Meta AI (WhatsApp / Messenger),36,16.5
+Tool (USE1),Grammarly AI / QuillBot,29,13.3
 Tool (USE1),GitHub Copilot,24,11.0
-Tool (USE1),Microsoft Copilot,20,9.1
-Tool (USE1),Other tool,14,6.4
-Purpose (USE5),Understanding a topic or concept,209,95.4
-Purpose (USE5),Exam preparation,151,68.9
-Purpose (USE5),Writing or editing assignments,142,64.8
-Purpose (USE5),Summarising readings or lectures,132,60.3
-Purpose (USE5),Getting ideas,129,58.9
-Purpose (USE5),Finding research sources,93,42.5
-Purpose (USE5),Translation,88,40.2
-Purpose (USE5),Solving maths or problem sets,83,37.9
-Purpose (USE5),Coding / programming,73,33.3
-Purpose (USE5),Getting feedback on own work,68,31.1
-Purpose (USE5),Other purpose,12,5.5
+Tool (USE1),Perplexity,24,11.0
+Tool (USE1),Microsoft Copilot,20,9.2
+Tool (USE1),Other (box ticked),14,6.4
+Purpose (USE5),Understanding a topic or concept,208,95.4
+Purpose (USE5),Exam preparation,150,68.8
+Purpose (USE5),Writing or editing assignments,141,64.7
+Purpose (USE5),Summarising readings or lectures,131,60.1
+Purpose (USE5),Getting ideas,128,58.7
+Purpose (USE5),Finding research sources,93,42.7
+Purpose (USE5),Translation,87,39.9
+Purpose (USE5),Solving maths or problem sets,83,38.1
+Purpose (USE5),Coding / programming,73,33.5
+Purpose (USE5),Getting feedback on my own work,67,30.7
+Purpose (USE5),Other (box ticked),12,5.5
