@@ -1,0 +1,5 @@
+"outcome","direct_beta","direct_ci_low","direct_ci_high","direct_p","indirect_beta","indirect_ci_low","indirect_ci_high","indirect_p","total_beta","total_ci_low","total_ci_high","total_p","VAF","mediation_type"
+"CT",-0.318,-0.535,-0.105,"0.004",-0.016,-0.182,0.146,"0.842",-0.334,-0.462,-0.222,"< .001",0.049,"direct-only (no mediation)"
+"SC",-0.174,-0.36,0.023,"0.072",-0.01,-0.161,0.175,"0.908",-0.184,-0.31,-0.054,"0.005",0.054,"no mediation (direct and indirect CIs include 0)"
+"HC",-0.318,-0.503,-0.169,"< .001",0.088,-0.046,0.236,"0.217",-0.23,-0.371,-0.107,"< .001",-0.384,"direct-only (no mediation)"
+"ASE",-0.207,-0.387,-0.032,"0.028",-0.004,-0.146,0.153,"0.958",-0.211,-0.334,-0.11,"0.001",0.019,"direct-only (no mediation)"
